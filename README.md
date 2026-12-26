@@ -13,14 +13,38 @@ Final-year Computer Science and Engineering (AI & ML) student at A. P. Shah Inst
 
 ## 🚀 Featured projects
 
-### [CheckIt](https://github.com/sahil-b13/checkit) · [Live demo](https://checkit-api-k0t7.onrender.com)
-**Attendance irregularity and proxy detection (team project).** Cross-checks attendance records against gate logs and device identity using rules, Isolation Forest and graph clustering. Caught 37 of 39 planted proxy scenarios on synthetic data.
+### 🛡️ [CheckIt](https://github.com/sahil-b13/checkit) · [Live demo](https://checkit-api-k0t7.onrender.com)
+**Attendance irregularity and proxy detection platform (team project).** It checks attendance records against gate logs and device identity, then flags suspicious cases with evidence for a human to review.
 
-### [Hinglish Moderation Platform](https://github.com/sahil-b13/hinglish-mod-platform)
-**Real-time moderation for Hindi-English chat.** Streaming pipeline with per-user trust scoring, coordinated-spam detection and a moderator review dashboard.
+- **Detection:** 17 rules, robust z-score baselines, buddy-pair lift analysis, Isolation Forest and Louvain graph clustering.
+- **ML ranking:** gradient-boosted case ranking with ROC-AUC 0.99, against 0.66 for rules alone, on held-out people.
+- **Results:** caught 37 of 39 planted proxy scenarios and cleared 13 of 14 legitimate look-alikes. All results are on synthetic data.
+- **Security:** 20-second signed QR codes, passkeys, role-based access and a hash-chained audit log, with 55 tests in CI.
+- **LLM summaries:** people are pseudonymised, and a summary is discarded if it quotes a number missing from the evidence.
 
-### [PhishGuard](https://github.com/sahil-b13/PhishGuard)
-**Gmail phishing detector.** A Chrome extension and FastAPI backend that score emails, URLs and attachments from 0 to 100.
+**Stack:** `Python` `FastAPI` `React` `PostgreSQL` `scikit-learn` `WebAuthn` `Groq`
+
+### 💬 [Hinglish Moderation Platform](https://github.com/sahil-b13/hinglish-mod-platform)
+**Real-time content moderation for Hindi-English code-mixed chat.**
+
+- **Pipeline:** Kafka producer and consumer, Redis state storage and Docker Compose setup.
+- **Spam detection:** SimHash fingerprints and Union-Find clustering to catch coordinated campaigns. A small hand-built test set gave 100% recall with no false merges at thresholds 13–17.
+- **Abuse control:** per-user trust scoring and Redis sliding-window rate limiting, tuned by simulation.
+- **Human in the loop:** a Streamlit review panel exports moderator corrections as labelled training data.
+- **Model:** a rule-based classifier with a 24-case adversarial set, plus fine-tuning scripts for HingBERT, HingRoBERTa and MuRIL.
+
+**Stack:** `Python` `Kafka (Redpanda)` `Redis` `Docker` `Streamlit` `Hugging Face`
+
+### 🎣 [PhishGuard](https://github.com/sahil-b13/PhishGuard)
+**Real-time Gmail phishing detector, built for an AI/ML & Cybersecurity Hackathon.**
+
+- **Architecture:** Chrome extension, FastAPI backend and a WebSocket live feed.
+- **Detection:** 6 engines covering email content, URLs, attachments and AI-generated text.
+- **Risk scoring:** weighted 0–100 score with minimum thresholds for critical signal combinations.
+- **Attack insight:** classifies BEC, spear phishing and credential harvesting, with explanations from a local LLM.
+- **Analytics:** campaign clustering, multi-stage attack-chain tracking and a React/TypeScript dashboard.
+
+**Stack:** `Python` `FastAPI` `JavaScript` `TypeScript` `React` `SQLite` `Ollama`
 
 ---
 
@@ -74,7 +98,6 @@ Final-year Computer Science and Engineering (AI & ML) student at A. P. Shah Inst
 | Cloud Virtual Internship, AICTE–EduSkills (AWS Academy curriculum) | Oct – Dec 2025 |
 | AI-ML Virtual Internship, AICTE–EduSkills (supported by Google for Developers) | Jul – Sep 2025 |
 | Network Security Associate Virtual Internship, AICTE–EduSkills (supported by Fortinet) | Oct – Dec 2024 |
-| Certificate of Internship Completion, Flying Stone Films | 2023 |
 
 ---
 
