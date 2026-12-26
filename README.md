@@ -14,7 +14,7 @@ Final-year Computer Science and Engineering (AI & ML) student at A. P. Shah Inst
 ## 🚀 Featured projects
 
 ### 🛡️ [CheckIt](https://github.com/sahil-b13/checkit) · [Live demo](https://checkit-api-k0t7.onrender.com)
-**Attendance irregularity and proxy detection platform (team project).** It checks attendance records against gate logs and device identity, then flags suspicious cases with evidence for a human to review.
+**Attendance irregularity and proxy detection platform, built at the 24-hour Srujan 2026 hackathon with Gaurav Kshirsagar, Pranay Bhere and Kalash Pandey.** It checks attendance records against gate logs and device identity, then flags suspicious cases with evidence for a human to review.
 
 - **Detection:** 17 rules, robust z-score baselines, buddy-pair lift analysis, Isolation Forest and Louvain graph clustering.
 - **ML ranking:** gradient-boosted case ranking with ROC-AUC 0.99, against 0.66 for rules alone, on held-out people.
@@ -83,6 +83,8 @@ Final-year Computer Science and Engineering (AI & ML) student at A. P. Shah Inst
 
 ## 🏆 Hackathons and achievements
 
+- ⭐ **Top 16, HACKUP 2026 (national-level hackathon):** competed with Team Sigmoid at A. C. Patil College of Engineering, Navi Mumbai (April 2026).
+- **Srujan 2026, 24-hour Mega Hackathon:** built CheckIt for the smart attendance problem statement (PS18) at B. K. Birla College, Kalyan, with L&T EduTech.
 - **AI/ML & Cybersecurity Hackathon:** built PhishGuard.
 - **Internal Hackathon 2024:** Team Leader.
 - **Internal Hackathon 2023:** Team Leader.
