@@ -83,7 +83,7 @@ Final-year Computer Science and Engineering (AI & ML) student at A. P. Shah Inst
 
 ## 🏆 Hackathons and achievements
 
-- ⭐ **Top 16, HACKUP 2026 (national-level hackathon):** competed with Team Sigmoid at A. C. Patil College of Engineering, Navi Mumbai (April 2026).
+- ⭐ **Top 16, HACKUP 2026 (24-hour national-level hackathon):** competed with Team Sigmoid at A. C. Patil College of Engineering, Navi Mumbai (April 2026).
 - **Srujan 2026, 24-hour Mega Hackathon:** built CheckIt for the smart attendance problem statement (PS18) at B. K. Birla College, Kalyan, with L&T EduTech.
 - **AI/ML & Cybersecurity Hackathon:** built PhishGuard.
 - **Internal Hackathon 2024:** Team Leader.
